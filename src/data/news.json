@@ -1,14 +1,679 @@
 {
-  "generatedAt": "2026-12-06T23:30:12.382Z",
-  "count": 3217,
+  "generatedAt": "2026-12-07T04:29:16.082Z",
+  "count": 3237,
   "items": [
     {
-      "title": "MLBTR Live Chat",
-      "summary": "Click here to submit questions and follow along with tonight’s live baseball chat",
+      "title": "How Bochy and Baker stack up among the game’s legendary managers",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
+      "pubDate": "2026-12-07T04:11:22.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know"
+        }
+      ]
+    },
+    {
+      "title": "Former Mets GM Sandy Alderson not voted into Hall of Fame",
+      "summary": "Alderson was one of six candidates who didn’t get the votes to make the Hall on this ballot.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/former-mets-gm-sandy-alderson-033756972.html",
+      "pubDate": "2026-12-07T03:37:56.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "mets"
+      ],
+      "players": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/former-mets-gm-sandy-alderson-033756972.html"
+        }
+      ]
+    },
+    {
+      "title": "AL East Notes: Red Sox, Yankees, Taira, Blue Jays, Grichuk",
+      "summary": "Aaron Civale was Boston’s only noteworthy pitching addition before the lockout, and it remains to be seen if the right-hander will end up in the Red Sox rotation or bullpen. Since Civale or one of the…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html",
+      "pubDate": "2026-12-07T03:33:40.000Z",
+      "source": "MLB Trade Rumors",
+      "sourceId": "mlbtraderumors",
+      "teams": [
+        "bluejays",
+        "redsox"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB Trade Rumors",
+          "sourceId": "mlbtraderumors",
+          "link": "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Baker, one of baseball&#39;s most essential and distinctive characters, is headed to Cooperstown",
+      "summary": "Hired as Giants manager way back in 1993, Baker managed to evolve alongside the game for three decades.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/article/dusty-baker-one-of-baseballs-most-essential-and-distinctive-characters-is-headed-to-cooperstown-032210637.html",
+      "pubDate": "2026-12-07T03:22:10.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/article/dusty-baker-one-of-baseballs-most-essential-and-distinctive-characters-is-headed-to-cooperstown-032210637.html"
+        }
+      ]
+    },
+    {
+      "title": "Baker to be enshrined in Hall of Fame following one-of-a-kind baseball career",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
+      "pubDate": "2026-12-07T03:13:59.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee"
+        },
+        {
+          "name": "MLB.com (Astros)",
+          "sourceId": "mlb-com-astros",
+          "link": "https://www.mlb.com/astros/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee"
+        },
+        {
+          "name": "MLB.com (Cubs)",
+          "sourceId": "mlb-com-cubs",
+          "link": "https://www.mlb.com/cubs/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee"
+        },
+        {
+          "name": "MLB.com (Dodgers)",
+          "sourceId": "mlb-com-dodgers",
+          "link": "https://www.mlb.com/dodgers/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee"
+        }
+      ]
+    },
+    {
+      "title": "Bruce Bochy, Dusty Baker elected unanimously to Baseball Hall of Fame",
+      "summary": "The MLB season is at a standstill, but the news is still coming hot.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/bruce-bochy-dusty-baker-elected-030249785.html",
+      "pubDate": "2026-12-07T03:02:49.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/bruce-bochy-dusty-baker-elected-030249785.html"
+        }
+      ]
+    },
+    {
+      "title": "Purple Row After Dark: HOF Contemporary Baseball Era Ballot results revealed",
+      "summary": "A space for discussing the day’s news — Rockies-centric or otherwise.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/purple-row-dark-hof-contemporary-030000358.html",
+      "pubDate": "2026-12-07T03:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "rockies"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/purple-row-dark-hof-contemporary-030000358.html"
+        }
+      ]
+    },
+    {
+      "title": "The L.A. Browns? How one day in '41 changed MLB",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/the-story-of-the-los-angeles-browns-changed-baseball-forever",
+      "pubDate": "2026-12-07T03:00:00.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/the-story-of-the-los-angeles-browns-changed-baseball-forever"
+        }
+      ]
+    },
+    {
+      "title": "Four-time World Series champ Bochy earns spot in Cooperstown",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame",
+      "pubDate": "2026-12-07T02:45:40.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame"
+        },
+        {
+          "name": "MLB.com (Padres)",
+          "sourceId": "mlb-com-padres",
+          "link": "https://www.mlb.com/padres/news/bruce-bochy-elected-to-national-baseball-hall-of-fame"
+        }
+      ]
+    },
+    {
+      "title": "Baseball Hall of Fame snubs: Lou Piniella and Joe Maddon miss out",
+      "summary": "While Dusty Baker and Bruce Bochy got on, some other top-tier",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/baseball-hall-fame-snubs-lou-024522017.html",
+      "pubDate": "2026-12-07T02:45:22.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/baseball-hall-fame-snubs-lou-024522017.html"
+        }
+      ]
+    },
+    {
+      "title": "Every manager to reach 2,000 wins",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/managers-with-2000-career-wins",
+      "pubDate": "2026-12-07T02:30:00.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/managers-with-2000-career-wins"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Baker and Bruce Bochy elected to Baseball Hall of Fame",
+      "summary": "Former Atlanta Braves player Dusty Baker, at that!",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/dusty-baker-bruce-bochy-elected-020324657.html",
+      "pubDate": "2026-12-07T02:03:24.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/dusty-baker-bruce-bochy-elected-020324657.html"
+        }
+      ]
+    },
+    {
+      "title": "Former Cincinnati Reds manager Dusty Baker elected to Baseball Hall of Fame",
+      "summary": "Congrats to Dusty on his pending induction in Cooperstown!",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/former-cincinnati-reds-manager-dusty-020140829.html",
+      "pubDate": "2026-12-07T02:01:40.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/former-cincinnati-reds-manager-dusty-020140829.html"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Baker & Bruce Bochy are Hall of Famers",
+      "summary": "Two pillars of the San Francisco era get their due.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/dusty-baker-bruce-bochy-hall-015348271.html",
+      "pubDate": "2026-12-07T01:53:48.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/dusty-baker-bruce-bochy-hall-015348271.html"
+        }
+      ]
+    },
+    {
+      "title": "Everything you need to know about Baseball Hall of Fame voting",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
+      "pubDate": "2026-12-07T01:52:00.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Baker and Bruce Bochy elected to Hall of Fame",
+      "summary": "Two managerial greats were elected to the Hall, as some figures from Yankees’ history fell short.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/dusty-baker-bruce-bochy-elected-015158934.html",
+      "pubDate": "2026-12-07T01:51:58.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/dusty-baker-bruce-bochy-elected-015158934.html"
+        }
+      ]
+    },
+    {
+      "title": "Baseball Hall of Fame: Dusty Baker, Bruce Bochy elected to Cooperstown by Era Committee",
+      "summary": "Baker is eighth all-time in managerial wins, while Bochy is one of just six managers with four World Series championships",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "\n                                                https://www.cbssports.com/mlb/news/baseball-hall-of-fame-dusty-baker-bruce-bochy-era-committee/\n                    ",
+      "pubDate": "2026-12-07T01:49:01.000Z",
+      "source": "CBS Sports MLB",
+      "sourceId": "cbssports-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "CBS Sports MLB",
+          "sourceId": "cbssports-mlb",
+          "link": "\n                                                https://www.cbssports.com/mlb/news/baseball-hall-of-fame-dusty-baker-bruce-bochy-era-committee/\n                    "
+        }
+      ]
+    },
+    {
+      "title": "Today in White Sox History: December 6",
+      "summary": "The Reds turn down a Maggs-for-Junior swap",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-014630678.html",
+      "pubDate": "2026-12-07T01:46:30.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "whitesox"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-014630678.html"
+        }
+      ]
+    },
+    {
+      "title": "How many toothpicks has Dusty Baker chewed?",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/how-many-toothpicks-has-dusty-baker-chewed",
+      "pubDate": "2026-12-07T01:46:00.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/how-many-toothpicks-has-dusty-baker-chewed"
+        }
+      ]
+    },
+    {
+      "title": "Former Cubs manager Dusty Baker elected to Hall of Fame",
+      "summary": "Three former Cubs managers were considered, but only Baker got the call to Cooperstown tonight.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/former-cubs-manager-dusty-baker-014536162.html",
+      "pubDate": "2026-12-07T01:45:36.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "cubs"
+      ],
+      "players": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/former-cubs-manager-dusty-baker-014536162.html"
+        }
+      ]
+    },
+    {
+      "title": "Managers Bruce Bochy and Dusty Baker elected to baseball’s Hall of Fame",
+      "summary": "They were voted in by the contemporary era committee.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/managers-bruce-bochy-dusty-baker-014149058.html",
+      "pubDate": "2026-12-07T01:41:49.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/managers-bruce-bochy-dusty-baker-014149058.html"
+        }
+      ]
+    },
+    {
+      "title": "Managers Dusty Baker, Bruce Bochy unanimously elected to National Baseball Hall of Fame",
+      "summary": "We’ll have at least two new members in the Hall of Fame next summer",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/managers-dusty-baker-bruce-bochy-014144484.html",
+      "pubDate": "2026-12-07T01:41:44.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/managers-dusty-baker-bruce-bochy-014144484.html"
+        }
+      ]
+    },
+    {
+      "title": "Bochy, Baker elected to Hall of Fame",
+      "summary": "Bruce Bochy and Dusty Baker have been elected to the Baseball Hall of Fame",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/bochy-baker-elected-hall-fame-013454699.html",
+      "pubDate": "2026-12-07T01:34:54.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/bochy-baker-elected-hall-fame-013454699.html"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Baker, Bruce Bochy Elected To Baseball Hall Of Fame",
+      "summary": "Longtime managers Dusty Baker and Bruce Bochy were elected to the Baseball Hall of Fame, as announced tonight by the Contemporary Baseball Era Committee. Baker and Bochy were each unanimous picks, rec…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html",
+      "pubDate": "2026-12-07T01:27:46.000Z",
+      "source": "MLB Trade Rumors",
+      "sourceId": "mlbtraderumors",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB Trade Rumors",
+          "sourceId": "mlbtraderumors",
+          "link": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html"
+        }
+      ]
+    },
+    {
+      "title": "St. Louis Cardinals Legend Bill White Misses Entry to Baseball Hall of Fame",
+      "summary": "The Contemporary Era ballots from the National Baseball Hall of Fame are in and St. Louis Cardinals legend Bill White did not get the votes necessary for entry. MLB.com just shared the results of the…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/st-louis-cardinals-legend-bill-012744839.html",
+      "pubDate": "2026-12-07T01:27:44.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/st-louis-cardinals-legend-bill-012744839.html"
+        }
+      ]
+    },
+    {
+      "title": "Dusty Baker, Bruce Bochy elected to Baseball Hall of Fame by Contemporary Era Committee",
+      "summary": "Baker is the only manager in MLB history to lead five different teams into the postseason, and Bochy won three World Series titles with the Giants.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/article/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame-by-contemporary-era-committee-012742945.html",
+      "pubDate": "2026-12-07T01:27:42.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/article/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame-by-contemporary-era-committee-012742945.html"
+        }
+      ]
+    },
+    {
+      "title": "Now immortal, Dusty Baker and Bruce Bochy are Baseball Hall of Famers",
+      "summary": "Two of the most accomplished managers in MLB history are going into the Hall of Fame.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/now-immortal-dusty-baker-bruce-012328955.html",
+      "pubDate": "2026-12-07T01:23:28.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/now-immortal-dusty-baker-bruce-012328955.html"
+        }
+      ]
+    },
+    {
+      "title": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
+      "pubDate": "2026-12-07T01:22:00.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026"
+        }
+      ]
+    },
+    {
+      "title": "First moves of the offseason put on hold by the lockout",
+      "summary": "Ketel Marte was NOT traded. Are you surprised? samath: Nope. He’s both a lot more valuable to the Diamondbacks than he is to any other team (only the Diamondbacks know the full behind-the-scenes), and…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/first-moves-offseason-put-hold-010000434.html",
+      "pubDate": "2026-12-07T01:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/first-moves-offseason-put-hold-010000434.html"
+        }
+      ]
+    },
+    {
+      "title": "Jack Hiatt Passes Away",
+      "summary": "Former big league catcher Jack Hiatt recently passed away at age 84. Hiatt played in nine MLB seasons from 1964-72 before embarking on a lengthy post-playing career that included several stints as a m…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlbtraderumors.com/2026/12/jack-hiatt-passes-away.html",
+      "pubDate": "2026-12-07T00:39:10.000Z",
+      "source": "MLB Trade Rumors",
+      "sourceId": "mlbtraderumors",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB Trade Rumors",
+          "sourceId": "mlbtraderumors",
+          "link": "https://www.mlbtraderumors.com/2026/12/jack-hiatt-passes-away.html"
+        }
+      ]
+    },
+    {
+      "title": "Was making pre-lockout moves or waiting for resolution the right move for Braves?",
+      "summary": "As we sit here in the lockout, a thought in my brain the last few days has been about the decision the Braves made to bolster their roster and make a number of signings before the lockout kicked in wh…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/making-pre-lockout-moves-waiting-001127631.html",
+      "pubDate": "2026-12-07T00:11:27.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/making-pre-lockout-moves-waiting-001127631.html"
+        }
+      ]
+    },
+    {
+      "title": "MLBTR Chat Transcript",
+      "summary": "Mark P The Weekend Chat returns to its normal timeslot during (you guessed it) the weekend. After.a minute to let some questions queue up, we’ll begin…. Si Can you see the Giants making a budget to si…",
       "titleJa": null,
       "summaryJa": null,
       "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-live-chat-929.html",
-      "pubDate": "2026-12-06T21:37:55.000Z",
+      "pubDate": "2026-12-06T23:46:55.000Z",
       "source": "MLB Trade Rumors",
       "sourceId": "mlbtraderumors",
       "teams": [],
@@ -307,6 +972,26 @@
           "name": "MLB.com",
           "sourceId": "mlb-com-news",
           "link": "https://www.mlb.com/news/how-yankees-found-core-players-for-1990s-dynasty"
+        }
+      ]
+    },
+    {
+      "title": "Ex-Giants managers Bruce Bochy, Dusty Baker unanimously elected to Hall of Fame",
+      "summary": "The Giants have had nearly two dozen managers since they moved from NYC to San Francisco. The two with the most wins are now headed back to New York.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/ex-giants-managers-bruce-bochy-172655990.html",
+      "pubDate": "2026-12-06T17:26:55.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/ex-giants-managers-bruce-bochy-172655990.html"
         }
       ]
     },
@@ -1379,26 +2064,6 @@
           "name": "MLB.com",
           "sourceId": "mlb-com-news",
           "link": "https://www.mlb.com/news/every-baseball-hall-of-fame-class-ranked"
-        }
-      ]
-    },
-    {
-      "title": "Everything you need to know about Baseball Hall of Fame voting",
-      "summary": "",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-      "pubDate": "2026-12-05T21:48:00.000Z",
-      "source": "MLB.com",
-      "sourceId": "mlb-com-news",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "MLB.com",
-          "sourceId": "mlb-com-news",
-          "link": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules"
         }
       ]
     },
@@ -72545,239 +73210,6 @@
           "name": "Yahoo Sports MLB",
           "sourceId": "yahoo-mlb",
           "link": "https://sports.yahoo.com/mlb/article/mlb-announces-pete-crow-armstrong-cody-bellinger-as-platinum-glove-winners-in-friday-night-news-dump-042925305.html"
-        }
-      ]
-    },
-    {
-      "title": "Tigers Outright Yilber Díaz",
-      "summary": "The Tigers sent right-hander Yilber Díaz outright to Triple-A Toledo, according to the MLB.com transaction tracker. Detroit designated him for assignment on Monday when they dropped their offseason ro…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlbtraderumors.com/2026/11/tigers-outright-yilber-diaz.html",
-      "pubDate": "2026-11-07T04:12:49.000Z",
-      "source": "MLB Trade Rumors",
-      "sourceId": "mlbtraderumors",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "sourceId": "mlbtraderumors",
-          "link": "https://www.mlbtraderumors.com/2026/11/tigers-outright-yilber-diaz.html"
-        }
-      ]
-    },
-    {
-      "title": "MLB announces Platinum Glove, Team Gold Glove, Heart & Hustle Award winners",
-      "summary": "Cubs, Jays get Team Gold Gloves, PCA, Bellinger win Platinum Gloves, Witt earns third consecutive Heart & Hustle Award",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/mlb-announces-platinum-glove-team-041211827.html",
-      "pubDate": "2026-11-07T04:12:11.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "cubs"
-      ],
-      "players": [],
-      "topics": [
-        "milestone"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/mlb-announces-platinum-glove-team-041211827.html"
-        }
-      ]
-    },
-    {
-      "title": "How will Skubal fare in his 30s? History offers some clues",
-      "summary": "",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlb.com/news/tarik-skubal-projection-scenarios-for-free-agent-deal",
-      "pubDate": "2026-11-07T03:04:05.000Z",
-      "source": "MLB.com",
-      "sourceId": "mlb-com-news",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "MLB.com",
-          "sourceId": "mlb-com-news",
-          "link": "https://www.mlb.com/news/tarik-skubal-projection-scenarios-for-free-agent-deal"
-        }
-      ]
-    },
-    {
-      "title": "Ranking all 30 MLB rosters as the offseason gets going",
-      "summary": "",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlb.com/news/where-every-mlb-team-starts-2026-2027-offseason",
-      "pubDate": "2026-11-07T03:04:00.000Z",
-      "source": "MLB.com",
-      "sourceId": "mlb-com-news",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "MLB.com",
-          "sourceId": "mlb-com-news",
-          "link": "https://www.mlb.com/news/where-every-mlb-team-starts-2026-2027-offseason"
-        }
-      ]
-    },
-    {
-      "title": "What’s next for Schmitt after breakout season?",
-      "summary": "",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlb.com/news/casey-schmitt-s-2027-outlook-for-giants",
-      "pubDate": "2026-11-07T02:44:00.000Z",
-      "source": "MLB.com",
-      "sourceId": "mlb-com-news",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "MLB.com",
-          "sourceId": "mlb-com-news",
-          "link": "https://www.mlb.com/news/casey-schmitt-s-2027-outlook-for-giants"
-        }
-      ]
-    },
-    {
-      "title": "Twins Hire José Martínez As Minor League Coach",
-      "summary": "Former MLB outfielder José Martínez is taking a job in the Twins’ system as a minor league hitting coach, he announced. Martínez concluded his playing career in 2025 after a run in the Mexican League…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlbtraderumors.com/2026/11/twins-hire-jose-martinez-as-minor-league-coach.html",
-      "pubDate": "2026-11-07T02:13:05.000Z",
-      "source": "MLB Trade Rumors",
-      "sourceId": "mlbtraderumors",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "sourceId": "mlbtraderumors",
-          "link": "https://www.mlbtraderumors.com/2026/11/twins-hire-jose-martinez-as-minor-league-coach.html"
-        }
-      ]
-    },
-    {
-      "title": "2027 South Side Sox Top Prospect No. 93: Jackson Appel",
-      "summary": "An injury-shortened season leaves the patient backstop playing catch-up",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/2027-south-side-sox-top-011500624.html",
-      "pubDate": "2026-11-07T01:15:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "injury",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/2027-south-side-sox-top-011500624.html"
-        }
-      ]
-    },
-    {
-      "title": "Fear the Reaper",
-      "summary": "Roster Review: Mason Miller",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/fear-reaper-010000539.html",
-      "pubDate": "2026-11-07T01:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/fear-reaper-010000539.html"
-        }
-      ]
-    },
-    {
-      "title": "MLB Free Agents 2026-27: Who signs first? Sonny Gray, Jake Bauers could be among quickest to ink deals",
-      "summary": "Raisel Iglesias, Tyler Mahle and maybe even Tarik Skubal might also find new homes before the lockout hits.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/mlb-free-agents-2026-27-003124566.html",
-      "pubDate": "2026-11-07T00:31:24.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/mlb-free-agents-2026-27-003124566.html"
-        }
-      ]
-    },
-    {
-      "title": "Get FREE Premium Access Through The MLBTR Newsletter!",
-      "summary": "Every week, we hand out ONE YEAR of Front Office access to a lucky MLBTR newsletter subscriber. It just takes entering your name and email address to enter the contest. A Front Office subscription inc…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlbtraderumors.com/2026/11/get-free-premium-access-through-the-mlbtr-newsletter.html",
-      "pubDate": "2026-11-06T23:45:07.000Z",
-      "source": "MLB Trade Rumors",
-      "sourceId": "mlbtraderumors",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "sourceId": "mlbtraderumors",
-          "link": "https://www.mlbtraderumors.com/2026/11/get-free-premium-access-through-the-mlbtr-newsletter.html"
-        }
-      ]
-    },
-    {
-      "title": "Cerfolio named Cardinals' new general manager",
-      "summary": "",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlb.com/news/rob-cerfolio-cardinals-general-manager",
-      "pubDate": "2026-11-06T23:36:00.000Z",
-      "source": "MLB.com",
-      "sourceId": "mlb-com-news",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "MLB.com",
-          "sourceId": "mlb-com-news",
-          "link": "https://www.mlb.com/news/rob-cerfolio-cardinals-general-manager"
         }
       ]
     }
