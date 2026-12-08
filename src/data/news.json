@@ -1,7 +1,982 @@
 {
-  "generatedAt": "2026-12-08T05:16:20.750Z",
-  "count": 3273,
+  "generatedAt": "2026-12-08T16:58:51.526Z",
+  "count": 3296,
   "items": [
+    {
+      "title": "NPB’s Yakult Swallows Sign Jared Shuster",
+      "summary": "Former Braves, White Sox and Cardinals left-hander Jared Shuster is headed to Japan. He’s signed with Nippon Professional Baseball’s Yakult Swallows, the team announced this week. It’s a one-year deal…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlbtraderumors.com/2026/12/jared-shuster-signs-japan-yakult-swallows.html",
+      "pubDate": "2026-12-08T16:57:15.000Z",
+      "source": "MLB Trade Rumors",
+      "sourceId": "mlbtraderumors",
+      "teams": [
+        "whitesox"
+      ],
+      "players": [],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "MLB Trade Rumors",
+          "sourceId": "mlbtraderumors",
+          "link": "https://www.mlbtraderumors.com/2026/12/jared-shuster-signs-japan-yakult-swallows.html"
+        }
+      ]
+    },
+    {
+      "title": "Scott Boras isn't buying the cross-sport comparison for why MLB owners insist they need a salary cap",
+      "summary": "Unlike the other sports at the time they installed a cap, MLB is thriving right now",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "\n                                                https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/\n                    ",
+      "pubDate": "2026-12-08T16:30:32.000Z",
+      "source": "CBS Sports MLB",
+      "sourceId": "cbssports-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "CBS Sports MLB",
+          "sourceId": "cbssports-mlb",
+          "link": "\n                                                https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/\n                    "
+        }
+      ]
+    },
+    {
+      "title": "Dodgers 2026 season reviews",
+      "summary": "Here are all the player reviews of the 2026 season for the Los Angeles Dodgers, writing about 67 players who spent at least some time on the 40-man roster from the start of the 2025-26 offseason throu…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html",
+      "pubDate": "2026-12-08T16:27:58.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "dodgers"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html"
+        }
+      ]
+    },
+    {
+      "title": "How good can A.J. Puk be for the Washington Nationals?",
+      "summary": "A.J. Puk is one of many high variance signings for the Nats. I took a look at how good he can be in DC if healthy",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/good-j-puk-washington-nationals-161500543.html",
+      "pubDate": "2026-12-08T16:15:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/good-j-puk-washington-nationals-161500543.html"
+        }
+      ]
+    },
+    {
+      "title": "Jose Canseco’s daughter splits from MLB boyfriend",
+      "summary": "Model Josie Canseco and Braves pitcher AJ Smith-Shawver have called it quits.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.yahoo.com/entertainment/celebrity/articles/jose-canseco-daughter-splits-mlb-161402138.html",
+      "pubDate": "2026-12-08T16:14:02.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://www.yahoo.com/entertainment/celebrity/articles/jose-canseco-daughter-splits-mlb-161402138.html"
+        }
+      ]
+    },
+    {
+      "title": "2026 Dodgers season review: Freddie Freeman",
+      "summary": "In his fifth season as a Dodger, a power slump in the second half marked the beginning of the end for Freeman’s career.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/2026-dodgers-season-review-freddie-160600549.html",
+      "pubDate": "2026-12-08T16:06:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "dodgers"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/2026-dodgers-season-review-freddie-160600549.html"
+        }
+      ]
+    },
+    {
+      "title": "Which pitcher might the Cincinnati Reds sign next on this offseason’s reunion tour?",
+      "summary": "More old friend alerts!",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/pitcher-might-cincinnati-reds-sign-160005927.html",
+      "pubDate": "2026-12-08T16:00:05.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/pitcher-might-cincinnati-reds-sign-160005927.html"
+        }
+      ]
+    },
+    {
+      "title": "What’s Left with Latest Royals Signing + Fact-Checking Lockout Claims!",
+      "summary": "The Kansas City Royals signing Craig Kimbrel for 2027 was supposed to be a joke, guys.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/left-latest-royals-signing-fact-160000379.html",
+      "pubDate": "2026-12-08T16:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/left-latest-royals-signing-fact-160000379.html"
+        }
+      ]
+    },
+    {
+      "title": "Yankees Birthday of the Day: Mike Mussina",
+      "summary": "Happy Birthday, Moose!",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/yankees-birthday-day-mike-mussina-160000879.html",
+      "pubDate": "2026-12-08T16:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/yankees-birthday-day-mike-mussina-160000879.html"
+        }
+      ]
+    },
+    {
+      "title": "Hall of Fame Polls: Jimmy Rollins",
+      "summary": "This is Jimmy Rollins’ sixth time on the ballot. He received 25.4% of the vote last year, up from 9.4% in his first year. Still, he isn’t gaining support quickly enough to reach the Hall of Fame. Roll…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/hall-fame-polls-jimmy-rollins-155804288.html",
+      "pubDate": "2026-12-08T15:58:04.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/hall-fame-polls-jimmy-rollins-155804288.html"
+        }
+      ]
+    },
+    {
+      "title": "A brief history of MLB strikes and lockouts amid the 10th work stoppage in modern league history",
+      "summary": "The current owner lockout, which kicked in minutes after the CBA expired at 11:59 p.m. on Dec. 1, has once again threatened the state of baseball as we know it",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "\n                                                https://www.cbssports.com/mlb/news/mlb-strikes-lockouts-history/\n                    ",
+      "pubDate": "2026-12-08T15:51:13.000Z",
+      "source": "CBS Sports MLB",
+      "sourceId": "cbssports-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "CBS Sports MLB",
+          "sourceId": "cbssports-mlb",
+          "link": "\n                                                https://www.cbssports.com/mlb/news/mlb-strikes-lockouts-history/\n                    "
+        }
+      ]
+    },
+    {
+      "title": "The day that Johan Santana tried to save the Mets' season",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/mets/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
+      "pubDate": "2026-12-08T15:30:19.000Z",
+      "source": "MLB.com (Mets)",
+      "sourceId": "mlb-com-mets",
+      "teams": [
+        "mets"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com (Mets)",
+          "sourceId": "mlb-com-mets",
+          "link": "https://www.mlb.com/mets/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008"
+        }
+      ]
+    },
+    {
+      "title": "Where are they now? Looking at where some former Mets signed this offseason",
+      "summary": "A few old friends found themselves with new homes before the lockout.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/where-now-looking-where-former-150000739.html",
+      "pubDate": "2026-12-08T15:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "mets"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/where-now-looking-where-former-150000739.html"
+        }
+      ]
+    },
+    {
+      "title": "Tuesday Rockpile: Should the Rockies bring back Jordan Romano?",
+      "summary": "A key part of the Rockies 2027 roster remains vacant.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/tuesday-rockpile-rockies-bring-back-150000029.html",
+      "pubDate": "2026-12-08T15:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "rockies"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/tuesday-rockpile-rockies-bring-back-150000029.html"
+        }
+      ]
+    },
+    {
+      "title": "Cubs BCB This Morning: What’s your Cubs fan origin story?",
+      "summary": "Being a Cubs fan is something special. How did you join the family of Cubs fans?",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/collectibles/articles/cubs-bcb-morning-cubs-fan-150000300.html",
+      "pubDate": "2026-12-08T15:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "cubs"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/collectibles/articles/cubs-bcb-morning-cubs-fan-150000300.html"
+        }
+      ]
+    },
+    {
+      "title": "Elephant Rumblings: Top Remaining FA Options For the Athletics",
+      "summary": "MLB News Roundup",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-top-remaining-fa-145844209.html",
+      "pubDate": "2026-12-08T14:58:44.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-top-remaining-fa-145844209.html"
+        }
+      ]
+    },
+    {
+      "title": "Guardians News: Clase and Ortiz Trial Ends",
+      "summary": "News and Notes for Tuesday, December 8th, 2026",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/guardians-news-clase-ortiz-trial-144922009.html",
+      "pubDate": "2026-12-08T14:49:22.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/guardians-news-clase-ortiz-trial-144922009.html"
+        }
+      ]
+    },
+    {
+      "title": "Today in White Sox History: December 8",
+      "summary": "Lance Lynn arrives in Chicago, fortifying a rotation that would be the envy off all MLB",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-144900434.html",
+      "pubDate": "2026-12-08T14:49:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "whitesox"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-144900434.html"
+        }
+      ]
+    },
+    {
+      "title": "The Opener: Player Chats, Lockout Spotlights, Clase",
+      "summary": "Fernando Tatis Jr. is looking comfortable at shortstop during winter ball (video link via LIDOM on X). Both of his appearances for Estrellas have come at the position. He’s also 4-for-7 with a double…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chats-lockout-spotlights-clase.html",
+      "pubDate": "2026-12-08T14:43:53.000Z",
+      "source": "MLB Trade Rumors",
+      "sourceId": "mlbtraderumors",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB Trade Rumors",
+          "sourceId": "mlbtraderumors",
+          "link": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chats-lockout-spotlights-clase.html"
+        }
+      ]
+    },
+    {
+      "title": "Is Padres offense capable of winning World Series?",
+      "summary": "Two offensive reinforcements look to improve San Diego’s numbers and chances.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/padres-offense-capable-winning-world-143000117.html",
+      "pubDate": "2026-12-08T14:30:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "padres"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/padres-offense-capable-winning-world-143000117.html"
+        }
+      ]
+    },
+    {
+      "title": "Fantasy Baseball Shortstop Breakdown: CJ Abrams&#39; breakout, Kevin McGonigle&#39;s arrival, and more",
+      "summary": "Eric Samulski breaks down the top fantasy shortstops of 2026, identifies potential breakouts and prospects to watch",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/fantasy/articles/fantasy-baseball-shortstop-breakdown-cj-140500994.html",
+      "pubDate": "2026-12-08T14:05:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/fantasy/articles/fantasy-baseball-shortstop-breakdown-cj-140500994.html"
+        }
+      ]
+    },
+    {
+      "title": "Arizona Diamondbacks News 12/8",
+      "summary": "Bochy and Baker enter the HoF while Clase and Ortiz are found guilty in court",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/arizona-diamondbacks-news-12-8-140000117.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/arizona-diamondbacks-news-12-8-140000117.html"
+        }
+      ]
+    },
+    {
+      "title": "Tuesday Morning Texas Rangers Update",
+      "summary": "The latest on the once and future World Series champion Texas Rangers",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/tuesday-morning-texas-rangers-140000043.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/tuesday-morning-texas-rangers-140000043.html"
+        }
+      ]
+    },
+    {
+      "title": "Let’s Remember Some Orioles: Jonathan Schoop",
+      "summary": "One of our favorites from those winning teams a decade ago.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/let-remember-orioles-jonathan-schoop-140000471.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/let-remember-orioles-jonathan-schoop-140000471.html"
+        }
+      ]
+    },
+    {
+      "title": "How did you get into baseball?",
+      "summary": "I wonder if my kids will actually be “into” baseball as adults",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/did-baseball-140000043.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/did-baseball-140000043.html"
+        }
+      ]
+    },
+    {
+      "title": "Who will be the Phillies utility infielder next season?",
+      "summary": "Are they currently on the roster?",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/phillies-utility-infielder-next-season-140000397.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/phillies-utility-infielder-next-season-140000397.html"
+        }
+      ]
+    },
+    {
+      "title": "Detroit Tigers 2026 BYB preseason prospect list review #11-20",
+      "summary": "Our 2026 preseason prospect list review series continues with the second to last installment.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/detroit-tigers-2026-byb-preseason-140000456.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/detroit-tigers-2026-byb-preseason-140000456.html"
+        }
+      ]
+    },
+    {
+      "title": "Yankees Potential Free Agent Target: José Alvarado",
+      "summary": "Jose Alvarado helped the Knicks win their first title in 53 years. Could José Alvarado do the same for the Yankees?",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/yankees-potential-free-agent-target-140000980.html",
+      "pubDate": "2026-12-08T14:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/yankees-potential-free-agent-target-140000980.html"
+        }
+      ]
+    },
+    {
+      "title": "Seahawks improve NFL playoffs outlook with rout of Cowboys; Michigan must pivot after DeBoer rejection",
+      "summary": "Plus, we rank all 42 college bowl games",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "\n                                                https://www.cbssports.com/nfl/news/seahawks-improve-nfl-playoffs-outlook-with-rout-of-cowboys-michigan-must-pivot-after-deboer-rejection/\n                    ",
+      "pubDate": "2026-12-08T13:56:20.000Z",
+      "source": "CBS Sports MLB",
+      "sourceId": "cbssports-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "CBS Sports MLB",
+          "sourceId": "cbssports-mlb",
+          "link": "\n                                                https://www.cbssports.com/nfl/news/seahawks-improve-nfl-playoffs-outlook-with-rout-of-cowboys-michigan-must-pivot-after-deboer-rejection/\n                    "
+        }
+      ]
+    },
+    {
+      "title": "11 moments that got Moose to Cooperstown",
+      "summary": "",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
+      "pubDate": "2026-12-08T13:46:00.000Z",
+      "source": "MLB.com",
+      "sourceId": "mlb-com-news",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "MLB.com",
+          "sourceId": "mlb-com-news",
+          "link": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702"
+        }
+      ]
+    },
+    {
+      "title": "The Season That Was: Daulton Varsho",
+      "summary": "A look at Varsho’s 2026 season",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/season-daulton-varsho-134100727.html",
+      "pubDate": "2026-12-08T13:41:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/season-daulton-varsho-134100727.html"
+        }
+      ]
+    },
+    {
+      "title": "Atlanta Braves News: Austin Riley, more",
+      "summary": "One day closer to the new year, one that hopefully has baseball.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/atlanta-braves-news-austin-riley-133101265.html",
+      "pubDate": "2026-12-08T13:31:01.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/atlanta-braves-news-austin-riley-133101265.html"
+        }
+      ]
+    },
+    {
+      "title": "Mets Morning News: Benge gets engaged, GKR get ready for their close-up",
+      "summary": "Your Tuesday morning dose of New York Mets and MLB news, notes, and links.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/mets-morning-news-benge-gets-133000278.html",
+      "pubDate": "2026-12-08T13:30:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "mets"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/mets-morning-news-benge-gets-133000278.html"
+        }
+      ]
+    },
+    {
+      "title": "Dodgers notes: Kiké Hernández uncertain future, RotoGraphs pitcher projections",
+      "summary": "Kiké Hernández has been a fixture in the Dodgers’ lineup for more than a decade, but that time may soon be up. On Sunday, Hernandez told reporters, including Jarniel Canalas Conde of El Vocero and sta…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/dodgers-notes-kik-hern-ndez-132800188.html",
+      "pubDate": "2026-12-08T13:28:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "dodgers"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/dodgers-notes-kik-hern-ndez-132800188.html"
+        }
+      ]
+    },
+    {
+      "title": "From Bay Area to Cooperstown: Dusty Baker, Bruce Bochy etched HOF careers",
+      "summary": "Former San Francisco Giants managers Dusty Baker and Bruce Bochy were unanimous selections to the Baseball Hall of Fame in Cooperstown, New York.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/bay-area-cooperstown-dusty-baker-132515387.html",
+      "pubDate": "2026-12-08T13:25:15.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/bay-area-cooperstown-dusty-baker-132515387.html"
+        }
+      ]
+    },
+    {
+      "title": "All 162: A Rarity in the Franchise History",
+      "summary": "Yesterday, Codify Baseball pointed out an impressive feat we have not seen happen in baseball since 2004: The fact Pierre accomplished that in 2004 is impressive, but he nearly pulled the same feat of…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/162-rarity-franchise-history-130100112.html",
+      "pubDate": "2026-12-08T13:01:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/162-rarity-franchise-history-130100112.html"
+        }
+      ]
+    },
+    {
+      "title": "Scaling the Rocks: The worst MLB megadeals?",
+      "summary": "Colorado Rockies news and links for Tuesday, December 8, 2026",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/scaling-rocks-worst-mlb-megadeals-130000488.html",
+      "pubDate": "2026-12-08T13:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "rockies"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/scaling-rocks-worst-mlb-megadeals-130000488.html"
+        }
+      ]
+    },
+    {
+      "title": "Chicago Cubs news — Robbie Ray, Hiromi Itoh, Michael Kelly",
+      "summary": "The Cubs might be wondering if the Padres’ Robbie Ray could be a fit in Chicago’s rotation after the lockout.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-robbie-ray-130000174.html",
+      "pubDate": "2026-12-08T13:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [
+        "cubs",
+        "padres"
+      ],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-robbie-ray-130000174.html"
+        }
+      ]
+    },
+    {
+      "title": "Greatest Washington Senators: A Twinkie Town Definitive List (Round 7)",
+      "summary": "Big Firpo Energy",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/greatest-washington-senators-twinkie-town-130000123.html",
+      "pubDate": "2026-12-08T13:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/greatest-washington-senators-twinkie-town-130000123.html"
+        }
+      ]
+    },
+    {
+      "title": "MLB Lockout Talk: Day 7",
+      "summary": "The MLB Lockout continues, so today we’re talking about our favorite audiobook performances!",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/mlb-lockout-talk-day-7-130000107.html",
+      "pubDate": "2026-12-08T13:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/mlb-lockout-talk-day-7-130000107.html"
+        }
+      ]
+    },
+    {
+      "title": "Kansas City Royals News: Salvy best catcher in Royals history",
+      "summary": "As if there was any doubt.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-salvy-130000341.html",
+      "pubDate": "2026-12-08T13:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-salvy-130000341.html"
+        }
+      ]
+    },
+    {
+      "title": "Orioles news: Guardians pitchers convicted in pitch-rigging trial",
+      "summary": "Emmanuel Clase was convicted on four counts and Luis Ortiz on one as the high-profile trial ended yesterday.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/betting/articles/orioles-news-guardians-pitchers-convicted-120000318.html",
+      "pubDate": "2026-12-08T12:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/betting/articles/orioles-news-guardians-pitchers-convicted-120000318.html"
+        }
+      ]
+    },
+    {
+      "title": "The Next Cardinals Playoff Rotation Exists In Memphis",
+      "summary": "As we all attempt to crawl out from under the rock of existential fear, under the presumption that it appears more likely by the day that losing major league baseball games is a very real possibility.…",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/next-cardinals-playoff-rotation-exists-120000770.html",
+      "pubDate": "2026-12-08T12:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/next-cardinals-playoff-rotation-exists-120000770.html"
+        }
+      ]
+    },
+    {
+      "title": "Phillies news: Cristopher Sanchez, Lenny Dykstra, Emmanuel Clase",
+      "summary": "More like Emmanuel Clase-less amirite?",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/phillies-news-cristopher-sanchez-lenny-120000525.html",
+      "pubDate": "2026-12-08T12:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/phillies-news-cristopher-sanchez-lenny-120000525.html"
+        }
+      ]
+    },
+    {
+      "title": "Yankees 2026 Roster Report Cards: Ryan Weathers",
+      "summary": "Weathers gave the Yankees plenty of reasons to like what they saw in his first season in the Bronx.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/yankees-2026-roster-report-cards-120000329.html",
+      "pubDate": "2026-12-08T12:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/yankees-2026-roster-report-cards-120000329.html"
+        }
+      ]
+    },
+    {
+      "title": "Today on Pinstripe Alley – 12/8/26",
+      "summary": "Just over three weeks remain in 2026.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/today-pinstripe-alley-12-8-110000886.html",
+      "pubDate": "2026-12-08T11:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/today-pinstripe-alley-12-8-110000886.html"
+        }
+      ]
+    },
+    {
+      "title": "Phillies added three bats — is their cleanup hitter among them?",
+      "summary": "Finding a steady bat behind Bryce Harper has been a problem for three years, and Philadelphia is again banking on a rebound.",
+      "titleJa": null,
+      "summaryJa": null,
+      "link": "https://sports.yahoo.com/mlb/articles/phillies-added-three-bats-cleanup-070000858.html",
+      "pubDate": "2026-12-08T07:00:00.000Z",
+      "source": "Yahoo Sports MLB",
+      "sourceId": "yahoo-mlb",
+      "teams": [],
+      "players": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo Sports MLB",
+          "sourceId": "yahoo-mlb",
+          "link": "https://sports.yahoo.com/mlb/articles/phillies-added-three-bats-cleanup-070000858.html"
+        }
+      ]
+    },
     {
       "title": "Yankees news: Some belated reports and rumors",
       "summary": "The Yankees had inquired into Kaima Taira; problems with the HOF selection process; Winter Meetings history",
@@ -6094,28 +7069,6 @@
           "name": "MLB.com",
           "sourceId": "mlb-com-news",
           "link": "https://www.mlb.com/news/david-wright-hall-of-fame-case"
-        }
-      ]
-    },
-    {
-      "title": "Dodgers 2026 season reviews",
-      "summary": "Here are all the player reviews of the 2026 season for the Los Angeles Dodgers, writing about 67 players who spent at least some time on the 40-man roster from the start of the 2025-26 offseason throu…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html",
-      "pubDate": "2026-12-04T17:48:28.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "dodgers"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/dodgers-2026-season-reviews-172114439.html"
         }
       ]
     },
@@ -73420,496 +74373,6 @@
           "name": "Yahoo Sports MLB",
           "sourceId": "yahoo-mlb",
           "link": "https://sports.yahoo.com/articles/2026-atlanta-braves-player-review-170000045.html"
-        }
-      ]
-    },
-    {
-      "title": "Emilio Pagán Keeps Getting It Done",
-      "summary": "Right-handed reliever Emilio Pagán is a free agent after declining his $10MM player option with the Reds. We ranked him at No. 35 on our list of the Top 50 Free Agents, and two of MLBTR’s three full-t…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlbtraderumors.com/2026/11/emilio-pagan-keeps-getting-it-done.html",
-      "pubDate": "2026-11-08T16:53:42.000Z",
-      "source": "MLB Trade Rumors",
-      "sourceId": "mlbtraderumors",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "sourceId": "mlbtraderumors",
-          "link": "https://www.mlbtraderumors.com/2026/11/emilio-pagan-keeps-getting-it-done.html"
-        }
-      ]
-    },
-    {
-      "title": "Free Agent Poll: Tarik Skubal",
-      "summary": "We have been doing this for a few years now: looking at the top free agents, using the contract Ben Clemens suggests he’ll get, and asking whether you would like the Jays to give him that contract. Th…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/free-agent-poll-tarik-skubal-163640821.html",
-      "pubDate": "2026-11-08T16:36:40.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/free-agent-poll-tarik-skubal-163640821.html"
-        }
-      ]
-    },
-    {
-      "title": "Wrigley Field historical sleuthing: 1985 edition",
-      "summary": "A fascinating blast from the past.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/wrigley-field-historical-sleuthing-1985-160000600.html",
-      "pubDate": "2026-11-08T16:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/wrigley-field-historical-sleuthing-1985-160000600.html"
-        }
-      ]
-    },
-    {
-      "title": "The Phillies and one-year contracts",
-      "summary": "The Phillies may have to once again sign some players to one-year contracts to fill holes",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/phillies-one-contracts-155900868.html",
-      "pubDate": "2026-11-08T15:59:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/phillies-one-contracts-155900868.html"
-        }
-      ]
-    },
-    {
-      "title": "Superstitions prevail: If it ain’t broke, don’t move",
-      "summary": "From lucky jerseys to familiar seats, sports fans embrace superstitions that make absolutely no sense",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/superstitions-prevail-ain-t-broke-153500539.html",
-      "pubDate": "2026-11-08T15:35:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/superstitions-prevail-ain-t-broke-153500539.html"
-        }
-      ]
-    },
-    {
-      "title": "Eric Wagaman Elects Free Agency",
-      "summary": "Infielder Eric Wagaman has elected free agency, according to his transactions log at MLB.com. That was the expected outcome after the Mets outrighted him off the 40-man roster a week ago. He’s now on…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlbtraderumors.com/2026/11/eric-wagaman-elects-free-agency.html",
-      "pubDate": "2026-11-08T15:01:55.000Z",
-      "source": "MLB Trade Rumors",
-      "sourceId": "mlbtraderumors",
-      "teams": [
-        "mets"
-      ],
-      "players": [],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "sourceId": "mlbtraderumors",
-          "link": "https://www.mlbtraderumors.com/2026/11/eric-wagaman-elects-free-agency.html"
-        }
-      ]
-    },
-    {
-      "title": "David Peterson failed in his last chance with the Mets",
-      "summary": "Peterson’s struggles led to the longest tenured Met being shown the door.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/david-peterson-failed-last-chance-150000799.html",
-      "pubDate": "2026-11-08T15:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "mets"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/david-peterson-failed-last-chance-150000799.html"
-        }
-      ]
-    },
-    {
-      "title": "Mets Morning News: Current and former SNY employees react to mass layoffs",
-      "summary": "Your Sunday morning dose of New York Mets and MLB news, notes, and links.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/mets-morning-news-current-former-150000958.html",
-      "pubDate": "2026-11-08T15:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "mets"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/mets-morning-news-current-former-150000958.html"
-        }
-      ]
-    },
-    {
-      "title": "Mariners News: Lázaro Montes, Ty France, and Billy Beane",
-      "summary": "It’s Sunday, and if it’s Sunday, it’s Meet the Links.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/mariners-news-l-zaro-montes-150000892.html",
-      "pubDate": "2026-11-08T15:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/mariners-news-l-zaro-montes-150000892.html"
-        }
-      ]
-    },
-    {
-      "title": "Alex McCoy makes statement at home run derby",
-      "summary": "News to know about your San Diego Padres and MLB for November 8, 2026.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/alex-mccoy-makes-statement-home-143000776.html",
-      "pubDate": "2026-11-08T14:30:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "padres"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/alex-mccoy-makes-statement-home-143000776.html"
-        }
-      ]
-    },
-    {
-      "title": "The Opener: France, Scherzer, Free Agent Prediction Contest",
-      "summary": "On this day in 1954, the then-Philadelphia Athletics were set to relocate to Kansas City through a 6-2 vote of the American League owners. The A’s had won five World Series titles in their 54-year run…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://www.mlbtraderumors.com/2026/11/the-opener-france-scherzer-free-agent-prediction-contest.html",
-      "pubDate": "2026-11-08T14:02:36.000Z",
-      "source": "MLB Trade Rumors",
-      "sourceId": "mlbtraderumors",
-      "teams": [],
-      "players": [],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "sourceId": "mlbtraderumors",
-          "link": "https://www.mlbtraderumors.com/2026/11/the-opener-france-scherzer-free-agent-prediction-contest.html"
-        }
-      ]
-    },
-    {
-      "title": "Did the Braves make a “deliberate decision” to buy wins in 2026?",
-      "summary": "Or was it just a consequence of contracts before the offseason?",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/did-braves-deliberate-decision-buy-140000336.html",
-      "pubDate": "2026-11-08T14:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/did-braves-deliberate-decision-buy-140000336.html"
-        }
-      ]
-    },
-    {
-      "title": "Which Cardinals move will tell you the most about 2027?",
-      "summary": "For those of you who have already taken in my early bird podcast I posted through The Feed, thank you and you know where I will be headed in this article. As we attempt to figure out the best way to s…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/cardinals-move-tell-most-2027-140000625.html",
-      "pubDate": "2026-11-08T14:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/cardinals-move-tell-most-2027-140000625.html"
-        }
-      ]
-    },
-    {
-      "title": "Will the Phillies finally be successful in the Japanese market?",
-      "summary": "Because the chances of this happening might not be better",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/phillies-finally-successful-japanese-market-140000744.html",
-      "pubDate": "2026-11-08T14:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/phillies-finally-successful-japanese-market-140000744.html"
-        }
-      ]
-    },
-    {
-      "title": "Today in White Sox History: November 8",
-      "summary": "An “eye in the sky” is born",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/today-white-sox-history-november-134400933.html",
-      "pubDate": "2026-11-08T13:44:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "whitesox"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/today-white-sox-history-november-134400933.html"
-        }
-      ]
-    },
-    {
-      "title": "The Moments that Made the 2026 Red Sox: Mickey Gasper’s Unforgettable August",
-      "summary": "Before we begin looking ahead to 2027, OTM is looking back at 2026, highlighting some of the biggest, strangest, and most memorable moments of a memorable season. Today, we look at one of the most imp…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/moments-made-2026-red-sox-133331162.html",
-      "pubDate": "2026-11-08T13:33:31.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "redsox"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/moments-made-2026-red-sox-133331162.html"
-        }
-      ]
-    },
-    {
-      "title": "Dodgers notes: Tarik Skubal, Josue De Paula",
-      "summary": "It has been 10 days since the 2026 season concluded with the Milwaukee Brewers winning their first World Series championship in franchise history. Unsurprisingly, there haven’t been any major moves th…",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/dodgers-notes-tarik-skubal-josue-130700072.html",
-      "pubDate": "2026-11-08T13:07:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "dodgers"
-      ],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/dodgers-notes-tarik-skubal-josue-130700072.html"
-        }
-      ]
-    },
-    {
-      "title": "Chicago Cubs news: Pete Crow-Armstrong Platinum Glove, Gold Glove, hot stove rumors",
-      "summary": "Plus, the Bears get romantic.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/chicago-cubs-news-pete-crow-130000911.html",
-      "pubDate": "2026-11-08T13:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "cubs"
-      ],
-      "players": [],
-      "topics": [
-        "milestone"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/chicago-cubs-news-pete-crow-130000911.html"
-        }
-      ]
-    },
-    {
-      "title": "This Week in Purple: Purple Row Award Nominees for Best Defensive Play, 2026",
-      "summary": "Colorado Rockies news and links for Sunday, November 8th, 2026",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/week-purple-purple-row-award-130000664.html",
-      "pubDate": "2026-11-08T13:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [
-        "rockies"
-      ],
-      "players": [],
-      "topics": [
-        "milestone"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/week-purple-purple-row-award-130000664.html"
-        }
-      ]
-    },
-    {
-      "title": "Yankees Birthday of the Day: Giancarlo Stanton",
-      "summary": "As his Yankee tenure nears an end, we look back at Giancarlo Stanton’s rocky nine years in New York.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/yankees-birthday-day-giancarlo-stanton-130000586.html",
-      "pubDate": "2026-11-08T13:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/yankees-birthday-day-giancarlo-stanton-130000586.html"
-        }
-      ]
-    },
-    {
-      "title": "Orioles news: Platoon needs in rotation, outfield",
-      "summary": "The early days of the offseason haven’t brought much Orioles news.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/orioles-news-platoon-needs-rotation-120000047.html",
-      "pubDate": "2026-11-08T12:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/orioles-news-platoon-needs-rotation-120000047.html"
-        }
-      ]
-    },
-    {
-      "title": "Phillies news: Jeremy Pena, rotation, Pete Crow-Armstrong",
-      "summary": "Imagine this guy as the starting shortstop in 2027",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/phillies-news-jeremy-pena-rotation-120000722.html",
-      "pubDate": "2026-11-08T12:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/phillies-news-jeremy-pena-rotation-120000722.html"
-        }
-      ]
-    },
-    {
-      "title": "Today on Pinstripe Alley – 11/8/26",
-      "summary": "We are the waiting.",
-      "titleJa": null,
-      "summaryJa": null,
-      "link": "https://sports.yahoo.com/articles/today-pinstripe-alley-11-8-110000545.html",
-      "pubDate": "2026-11-08T11:00:00.000Z",
-      "source": "Yahoo Sports MLB",
-      "sourceId": "yahoo-mlb",
-      "teams": [],
-      "players": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo Sports MLB",
-          "sourceId": "yahoo-mlb",
-          "link": "https://sports.yahoo.com/articles/today-pinstripe-alley-11-8-110000545.html"
         }
       ]
     }
